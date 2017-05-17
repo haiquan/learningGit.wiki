@@ -1,3 +1,3 @@
-List all the pages
+Table of Contents
 * [Home Page](./Home)
 * [Detail Page](./Detail)
