@@ -1,3 +1,3 @@
 List all the pages
-* [Home Page](./home.md)
-* [Detail Page](./detail.md)
+* [Home Page](./Home)
+* [Detail Page](./Detail)
